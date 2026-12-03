@@ -40,7 +40,7 @@ SWOLF (braçadas + segundos): 29 → 37 → 28.
 \* Conta simples: 20 m ÷ braçadas. Na última tomada ele avançou cerca de 15% a mais por braçada, com 1 s a mais no tempo ("praticamente o mesmo tempo").
 
 > ⚠️ **Autorização:** o vídeo mostra o Fábio e cita o Pedro pelo nome. Confirmar com os dois antes de postar (diretrizes: histórias de atletas só com autorização).
-> Nota técnica: o paraquedas simula a *sensação* da correnteza (mais esforço pra avançar menos). Na fala do vídeo funciona como analogia; no texto escrito pode usar "simula a sensação" se quiser precisão.
+> Nota técnica: paraquedas ≠ correnteza. O paraquedas aumenta a carga de cada braçada (treino de força); a correnteza move a água e reduz o avanço em relação ao fundo, sem deixar a braçada mais pesada. Em comum: mais esforço pra avançar menos. A fala do vídeo fica como analogia; a legenda deixa claro que é "a sensação".
 
 **Temas:** piscina × mar · ambiente controlado · nado resistido · distância por braçada · contagem de braçadas como âncora de atenção · feedback objetivo · confiança e segurança no mar
 **Lado físico:** força específica, técnica e eficiência de braçada · **Lado mental:** atenção no controlável, feedback, confiança e segurança pra águas abertas
@@ -50,9 +50,9 @@ SWOLF (braçadas + segundos): 29 → 37 → 28.
 **Legenda (texto puro, pronto pra colar no Instagram):**
 > A piscina não substitui o mar. Mas é a melhor base pra ele. 🌊🏊‍♀️
 >
-> Simulamos correnteza com paraquedas:
-> 🪂 Com paraquedas = contra a correnteza: mais braçada, mais pernada.
-> ✨ Sem paraquedas = a favor: recuperar e nadar eficiente.
+> Usamos o paraquedas pra simular a sensação de nadar contra a correnteza. Não é igual ao mar, mas reproduz o principal: mais esforço pra avançar menos.
+> 🪂 Com paraquedas: mais braçada, mais pernada.
+> ✨ Sem paraquedas: como a favor da corrente, hora de recuperar e nadar eficiente.
 >
 > Fábio em 20 m (braçadas | tempo | SWOLF*):
 > Normal: 15 | 14 s | 29
