@@ -50,34 +50,26 @@ SWOLF (braçadas + segundos): 29 → 37 → 28.
 **Legenda (texto puro, pronto pra colar no Instagram):**
 > A piscina não substitui o mar. Mas é a melhor base pra ele. 🌊🏊‍♀️
 >
-> Nesse treino simulamos correnteza com paraquedas:
-> 🪂 Com paraquedas = contra a correnteza. Mais braçada, mais pernada pra avançar.
-> ✨ Sem paraquedas = a favor da correnteza. Hora de recuperar e nadar eficiente.
+> Simulamos correnteza com paraquedas:
+> 🪂 Com paraquedas = contra a correnteza: mais braçada, mais pernada.
+> ✨ Sem paraquedas = a favor: recuperar e nadar eficiente.
 >
-> Resultado do Fábio em 20 m:
-> Nado normal: 15 braçadas em 14 s
-> Com paraquedas: 20 braçadas em 17 s
-> Sem paraquedas: 13 braçadas em 15 s
+> Fábio em 20 m (braçadas | tempo | SWOLF*):
+> Normal: 15 | 14 s | 29
+> Com paraquedas: 20 | 17 s | 37
+> Sem paraquedas: 13 | 15 s | 28
 > Praticamente o mesmo tempo, com menos braçadas.
+> *SWOLF = braçadas + segundos. Quanto menor, mais eficiente.
 >
-> 💪 No corpo: velocidade na água é frequência de braçada × distância por braçada. Treinar contra a resistência e depois soltar ensina a deslizar mais em cada puxada e gastar menos energia pra mesma distância.
+> 💪 Corpo: velocidade = frequência × distância por braçada. Treinar contra a resistência ensina a deslizar mais em cada puxada.
 >
-> 🧠 Na cabeça: contar braçadas leva a atenção pro que depende de você. E o número com o tempo é retorno objetivo: você não acha que melhorou, você vê. É assim que se constrói confiança e segurança pra nadar no mar.
+> 🧠 Cabeça: contar braçadas leva a atenção pro que depende de você. O número mostra a evolução e constrói confiança pro mar.
 >
-> 📊 E esses números viram planejamento. A partir deles a gente treina:
-> • Técnica: posição do corpo, pegada e rolamento, pra avançar mais em cada braçada
-> • Força: na água e fora dela, pra puxar mais água com o mesmo gesto
-> • Velocidade e aceleração: saber subir o ritmo quando precisa
-> • Resistência aeróbia (VO2máx): pra manter a braçada eficiente mesmo cansado
-> A meta é ficar mais rápido sem precisar de mais braçadas.
+> 📊 Daqui, o treino segue com técnica, força, velocidade e base aeróbia (VO2máx), pra ficar mais rápido sem precisar de mais braçadas.
 >
-> Dica: se o seu relógio mostra SWOLF (braçadas + segundos), é esse número que a gente busca baixar.
+> Dá pra ser leve e forte. 💛 Você conta braçadas no seu treino? 👇
 >
-> Na piscina, ambiente controlado, a gente constrói técnica, resistência e confiança. No mar, trabalha as especificidades. Dá pra ser leve e forte. 💛
->
-> Você conta braçadas no seu treino? 👇
->
-> 📚 Craig & Pendergast (1979), Medicine and Science in Sports: velocidade = frequência × distância por braçada.
+> 📚 Craig & Pendergast (1979), Medicine and Science in Sports.
 
 **Pode virar também:** carrossel "Frequência × distância por braçada" · post "Medo de mar: o que dá pra treinar na piscina" · gancho para o capítulo de percurso em etapas e frases de apoio do livro.
 
