@@ -45,12 +45,12 @@ Status: `postado` · `pronto` · `ideia`
 
 ### Post (status: pronto) — vídeo completo de 2 min, sem cortes
 
-**Legenda:**
+**Legenda (texto puro, pronto pra colar no Instagram):**
 > A piscina não substitui o mar. Mas é a melhor base pra ele. 🌊🏊‍♀️
 >
 > Nesse treino simulamos correnteza com paraquedas:
-> 🪂 **Com paraquedas = contra a correnteza.** Mais braçada, mais pernada pra avançar.
-> ✨ **Sem paraquedas = a favor da correnteza.** Hora de recuperar e nadar eficiente.
+> 🪂 Com paraquedas = contra a correnteza. Mais braçada, mais pernada pra avançar.
+> ✨ Sem paraquedas = a favor da correnteza. Hora de recuperar e nadar eficiente.
 >
 > Resultado do Fábio em 20 m:
 > Nado normal: 15 braçadas em 14 s
@@ -58,9 +58,9 @@ Status: `postado` · `pronto` · `ideia`
 > Sem paraquedas: 13 braçadas em 15 s
 > Praticamente o mesmo tempo, com menos braçadas.
 >
-> 💪 **No corpo:** velocidade na água é frequência de braçada × distância por braçada. Treinar contra a resistência e depois soltar ensina a deslizar mais em cada puxada e gastar menos energia pra mesma distância.
+> 💪 No corpo: velocidade na água é frequência de braçada × distância por braçada. Treinar contra a resistência e depois soltar ensina a deslizar mais em cada puxada e gastar menos energia pra mesma distância.
 >
-> 🧠 **Na cabeça:** contar braçadas leva a atenção pro que depende de você. E o número com o tempo é retorno objetivo: você não acha que melhorou, você vê. É assim que se constrói confiança e segurança pra nadar no mar.
+> 🧠 Na cabeça: contar braçadas leva a atenção pro que depende de você. E o número com o tempo é retorno objetivo: você não acha que melhorou, você vê. É assim que se constrói confiança e segurança pra nadar no mar.
 >
 > Na piscina, ambiente controlado, a gente constrói técnica, resistência e confiança. No mar, trabalha as especificidades. Dá pra ser leve e forte. 💛
 >
