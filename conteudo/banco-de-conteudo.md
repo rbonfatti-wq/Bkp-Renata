@@ -15,8 +15,11 @@ Status: `postado` · `pronto` · `ideia`
 
 **O treino (protocolo)**
 1. **20 m livre:** contar braçadas e marcar o tempo. É a referência.
-2. **20 m com paraquedas:** simula nadar contra a corrente. O número de braçadas sobe pra vencer a resistência; marcar o tempo.
-3. **Tira o paraquedas e nada 200 m:** contar braçadas a cada 20 m. Objetivo: **menos braçadas** com **tempo parecido** com o da referência, ou seja, deslizar mais em cada braçada.
+2. **20 m com paraquedas = contra a correnteza:** precisa de mais braçada e mais pernada pra avançar; marcar o tempo.
+3. **Tira o paraquedas = a favor da correnteza:** nada 200 m contando braçadas a cada 20 m. É hora de aproveitar pra recuperar e nadar mais eficiente, com menos braçada e menos pernada. Objetivo: **menos braçadas que nos 20 m iniciais**, em **tempo parecido**.
+
+> Fala da Renata no vídeo: "o paraquedas simula a correnteza". Fica como analogia. Tecnicamente ele simula a *sensação* (mais esforço pra avançar menos); se quiser precisão no texto escrito, usar "simula a sensação de nadar contra a correnteza".
+
 
 **Temas:** piscina × mar · ambiente controlado · nado resistido · comprimento de braçada · contagem de braçadas como âncora de atenção · feedback (dado objetivo) · segmentação
 **Lado físico:** força específica na água e eficiência de braçada · **Lado mental:** atenção no controlável, segmentação e confiança pra águas abertas
@@ -28,12 +31,12 @@ Status: `postado` · `pronto` · `ideia`
 
 2. > Como foi:
    > 1️⃣ 20 m normal: conta braçadas e marca o tempo.
-   > 2️⃣ 20 m com paraquedas: mais braçadas pra vencer a "correnteza".
-   > 3️⃣ Tira o paraquedas e nada 200 m contando a cada 20 m: **menos braçadas, tempo parecido**.
+   > 2️⃣ Com paraquedas = **contra a correnteza**: mais braçada e mais pernada pra avançar.
+   > 3️⃣ Sem paraquedas = **a favor da correnteza**: 200 m contando a cada 20 m. Aproveita pra recuperar e nadar eficiente: **menos braçadas, tempo parecido**.
 
 3. > **O que acontece no corpo:**
    > Velocidade na água = **frequência de braçada × distância por braçada**.
-   > Com resistência, o corpo precisa aplicar mais força em cada puxada. Quando tira o paraquedas, o desafio é manter essa força e **deslizar mais** a cada braçada.
+   > Com resistência, o corpo precisa aplicar mais força em cada puxada e pernada. Quando tira o paraquedas, o desafio é manter essa força e **deslizar mais** a cada braçada. No mar é igual: contra a corrente você trabalha; a favor, você recupera sem desperdiçar energia.
    > Nado resistido é uma ferramenta usada pra trabalhar força específica dentro da água. 💪
 
 4. > **O que acontece na cabeça:**
