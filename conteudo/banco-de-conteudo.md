@@ -7,70 +7,93 @@ Status: `postado` · `pronto` · `ideia`
 
 ---
 
-## 2026-12-02 — Natação com paraquedas: simulando correnteza na piscina
+## 2026-12-02 — Natação com paraquedas: a piscina como base para o mar
 
 **Material bruto**
-- Vídeo de 12 s (selfie na borda da piscina, atleta nadando com paraquedas, outro atleta cronometrando). Legenda já embutida: *"O que que a gente tá fazendo hoje aqui na piscina? A piscina é a base para o mar. Não substitui o mar, mas é uma excelente base para o mar. Ambiente controlado."*
-- Faltou gravar a explicação do educativo (vídeo de ~40 s que não subiu). Os textos abaixo usam a descrição da Renata.
+- Vídeo 1 (12 s): só a abertura, selfie na borda.
+- Vídeo 2 (2 min, versão completa, já com legenda automática): explicação do treino + resultado lido no cronômetro.
+
+**Transcrição (a partir da legenda automática do vídeo 2)**
+> O que que a gente tá fazendo hoje aqui na piscina? A piscina é a base para o mar. Não substitui o mar, mas é uma excelente base para o mar. Ambiente controlado.
+> A gente tá simulando aqui o assunto da semana: correnteza. O atleta nada 20 metros no crawl, no ritmo de prova, conta o número de braçadas e a gente marca o tempo. Depois ele faz 200 metros na nossa piscina com paraquedas, simulando uma correnteza. Depois desses 200 metros com paraquedas, ele vai fazer 200 metros sem paraquedas.
+> Com paraquedas simula o meu nado contra a correnteza, que eu preciso dar mais braçadas, bater mais perna. E depois eu simulo o nado a favor da correnteza, onde eu descansaria um pouco e recuperaria. Eu daria menos braçadas: natação mais eficiente, menos braçadas e menos perna. Então o ideal na última, sem o paraquedas, simulando a favor da correnteza, é um tempo menor ou igual, com menor número de braçadas.
+> Esse é um dos trabalhos que nós fazemos aqui na piscina do CT. Os atletas, tanto iniciante, intermediário e avançado, fazem a base da natação, trabalham as valências físicas da natação pra chegar mais bem preparados no mar: com técnica, com resistência e principalmente com mais confiança e segurança pra nadar no mar. E aí sim, lá a gente trabalha as especificidades do mar. Beleza, muito bom. Né, Pedro? Valeu.
+> **Pedro (cronômetro):** A primeira do Fábio, o nado normal, deu 15 braçadas em 14 segundos. Simulando a correnteza foi 20 braçadas em 17 segundos. E agora, tentando fazer menos, deslizando mais a braçada, ele fez 13 braçadas em 15 segundos, que é praticamente o mesmo tempo da primeira. Acaba descansando mais porque não tá precisando fazer tanta braçada pra percorrer a mesma distância. Excelente.
+
+**Corrigir na legenda automática antes de postar:** "olhe ritmo de prova" → "no ritmo de prova" · "com menos números de braçados" → "com menor número de braçadas" · conferir "o crawl e" → "no crawl".
 
 **O treino (protocolo)**
-1. **20 m livre:** contar braçadas e marcar o tempo. É a referência.
-2. **20 m com paraquedas = contra a correnteza:** precisa de mais braçada e mais pernada pra avançar; marcar o tempo.
-3. **Tira o paraquedas = a favor da correnteza:** nada 200 m contando braçadas a cada 20 m. É hora de aproveitar pra recuperar e nadar mais eficiente, com menos braçada e menos pernada. Objetivo: **menos braçadas que nos 20 m iniciais**, em **tempo parecido**.
+1. **20 m livre, ritmo de prova:** contar braçadas e marcar o tempo. É a referência.
+2. **200 m com paraquedas = contra a correnteza:** mais braçada e mais pernada pra avançar.
+3. **200 m sem paraquedas = a favor da correnteza:** contar braçadas a cada 20 m. Recuperar e nadar eficiente. Ideal: **tempo menor ou igual à referência, com menos braçadas**.
 
-> Fala da Renata no vídeo: "o paraquedas simula a correnteza". Fica como analogia. Tecnicamente ele simula a *sensação* (mais esforço pra avançar menos); se quiser precisão no texto escrito, usar "simula a sensação de nadar contra a correnteza".
+**Resultado do Fábio (por 20 m)**
 
+| Tomada | Braçadas | Tempo | Distância por braçada* |
+| --- | --- | --- | --- |
+| Nado normal (referência) | 15 | 14 s | ~1,33 m |
+| Com paraquedas | 20 | 17 s | ~1,00 m |
+| Sem paraquedas | 13 | 15 s | ~1,54 m |
 
-**Temas:** piscina × mar · ambiente controlado · nado resistido · comprimento de braçada · contagem de braçadas como âncora de atenção · feedback (dado objetivo) · segmentação
-**Lado físico:** força específica na água e eficiência de braçada · **Lado mental:** atenção no controlável, segmentação e confiança pra águas abertas
+\* Conta simples: 20 m ÷ braçadas. Na última tomada ele avançou cerca de 15% a mais por braçada, com 1 s a mais no tempo ("praticamente o mesmo tempo").
+
+> ⚠️ **Autorização:** o vídeo mostra o Fábio e cita o Pedro pelo nome. Confirmar com os dois antes de postar (diretrizes: histórias de atletas só com autorização).
+> Nota técnica: o paraquedas simula a *sensação* da correnteza (mais esforço pra avançar menos). Na fala do vídeo funciona como analogia; no texto escrito pode usar "simula a sensação" se quiser precisão.
+
+**Temas:** piscina × mar · ambiente controlado · nado resistido · distância por braçada · contagem de braçadas como âncora de atenção · feedback objetivo · confiança e segurança no mar
+**Lado físico:** força específica, técnica e eficiência de braçada · **Lado mental:** atenção no controlável, feedback, confiança e segurança pra águas abertas
 
 ### Stories (status: pronto)
 
-1. > Treino diferente hoje na piscina: **paraquedas** pra simular nadar contra a correnteza. 🏊‍♀️🌊
+1. > A piscina não substitui o mar. Mas é uma **excelente base** pra ele. 🏊‍♀️🌊
+   > Hoje simulamos o assunto da semana: **correnteza**.
    > (vídeo)
 
 2. > Como foi:
-   > 1️⃣ 20 m normal: conta braçadas e marca o tempo.
-   > 2️⃣ Com paraquedas = **contra a correnteza**: mais braçada e mais pernada pra avançar.
-   > 3️⃣ Sem paraquedas = **a favor da correnteza**: 200 m contando a cada 20 m. Aproveita pra recuperar e nadar eficiente: **menos braçadas, tempo parecido**.
+   > 1️⃣ 20 m em ritmo de prova: conta braçadas e marca o tempo.
+   > 2️⃣ 200 m com paraquedas = **contra a correnteza**: mais braçada, mais pernada.
+   > 3️⃣ 200 m sem paraquedas = **a favor da correnteza**: recupera e nada eficiente. Ideal: mesmo tempo (ou menos) com **menos braçadas**.
 
-3. > **O que acontece no corpo:**
+3. > O resultado (por 20 m):
+   > 🏊 Normal: **15 braçadas em 14 s**
+   > 🪂 Com paraquedas: **20 braçadas em 17 s**
+   > ✨ Sem paraquedas: **13 braçadas em 15 s**
+   > Praticamente o mesmo tempo, com 2 braçadas a menos. Mais deslize, menos gasto. 👏
+
+4. > **O que acontece no corpo:**
    > Velocidade na água = **frequência de braçada × distância por braçada**.
-   > Com resistência, o corpo precisa aplicar mais força em cada puxada e pernada. Quando tira o paraquedas, o desafio é manter essa força e **deslizar mais** a cada braçada. No mar é igual: contra a corrente você trabalha; a favor, você recupera sem desperdiçar energia.
-   > Nado resistido é uma ferramenta usada pra trabalhar força específica dentro da água. 💪
+   > Com resistência, o corpo precisa aplicar mais força em cada puxada e pernada. Sem o paraquedas, o desafio é manter essa força e **deslizar mais**: cada braçada leva mais longe, e com menos braçadas você gasta menos energia pra mesma distância.
 
-4. > **O que acontece na cabeça:**
+5. > **O que acontece na cabeça:**
    > Contar braçadas dá ao cérebro uma **tarefa concreta**: a atenção vai pro que depende de você (puxada, deslize, ritmo).
-   > E o número + o tempo são **feedback objetivo**: você não fica no "acho que nadei bem". Você sabe. 🧠
+   > E o número + o tempo são **feedback objetivo**: você não fica no "acho que nadei bem". Você vê. 🧠
+   > É isso que constrói **confiança e segurança** pra chegar no mar.
 
-5. > Por que a piscina?
-   > **A piscina não substitui o mar, mas é uma excelente base pra ele.**
-   > É ambiente controlado: dá pra medir, comparar e repetir. No mar tem onda, corrente, pouca visibilidade. Quem chegou lá sabendo o próprio número de braçadas e treinando nadar "contra" algo chega com mais recurso, no corpo e na cabeça.
-
-6. > E no mar, essa contagem vira ferramenta:
-   > 🔢 Contar braçadas = **percurso em etapas** (ex.: a cada 10 braçadas, olho a boia).
-   > 🎯 Correnteza contra? Foco na braçada eficiente, não no "não saio do lugar".
+6. > Por que a piscina?
+   > É ambiente controlado: dá pra medir, comparar e repetir. Iniciante, intermediário ou avançado: aqui se constrói técnica, resistência e confiança.
+   > No mar a gente trabalha as especificidades: onda, corrente, navegação.
    > ⚠️ Força não é teimosia: corrente forte demais, cansaço fora do normal ou falta de ar = parar, sinalizar, pedir apoio.
    > Você conta braçadas no seu treino? 👇
 
-### Ideia de Reels (status: ideia)
+### Reels (status: pronto para editar)
 
-**Gancho:** "A piscina não substitui o mar. Mas é a melhor base pra ele." (25 a 40 s)
+O vídeo de 2 min já está legendado. Para Reels, sugestão de corte em ~45 s:
 
-| Tempo | Imagem | Texto na tela / fala |
-| --- | --- | --- |
-| 0–3 s | Selfie na borda | "O que a gente tá fazendo hoje aqui na piscina?" |
-| 3–10 s | Atleta com paraquedas | "Paraquedas = nadar contra a correnteza. Mais braçadas pra sair do lugar." |
-| 10–18 s | Atleta sem paraquedas, cronômetro | "Tira o paraquedas: menos braçadas, mesmo tempo. Mais deslize a cada puxada." |
-| 18–28 s | Fala para a câmera | "Contar braçadas tira a cabeça do 'tá difícil' e leva pro que dá pra controlar. No mar, vira percurso em etapas." |
-| 28–35 s | Piscina aberta | "Ambiente controlado: dá pra medir, comparar e repetir. A piscina é a base pro mar. Dá pra ser leve e forte." |
+| Trecho | Conteúdo |
+| --- | --- |
+| Abertura | "A piscina é a base para o mar. Não substitui o mar, mas é uma excelente base." |
+| Explicação | Com paraquedas = contra a correnteza (mais braçada, mais perna) · sem paraquedas = a favor (recupera, menos braçadas) |
+| Resultado | Pedro lendo o cronômetro: 15 em 14 s → 20 em 17 s → 13 em 15 s |
+| Fechamento | "Mais confiança e segurança pra nadar no mar." |
+
+Texto na tela no resultado: **15 braçadas · 14 s → 🪂 20 · 17 s → ✨ 13 · 15 s**
 
 **Legenda (rascunho):**
-> Ontem a piscina virou mar com correnteza. 🌊🏊‍♀️
-> Primeiro 20 m normal, contando braçadas e tempo. Depois com paraquedas, que pede mais força e mais braçadas pra vencer a resistência. Por fim, sem paraquedas: 200 m contando a cada 20 m, buscando menos braçadas com o mesmo tempo.
+> A piscina não substitui o mar. Mas é a melhor base pra ele. 🌊🏊‍♀️
+> Hoje simulamos correnteza com paraquedas: contra a corrente, mais braçada e mais pernada. Sem paraquedas, a favor: hora de recuperar e nadar eficiente.
+> Resultado em 20 m: 15 braçadas em 14 s no nado normal, 20 em 17 s com paraquedas e 13 em 15 s depois. Praticamente o mesmo tempo, com menos braçadas.
 > No corpo: força específica e eficiência (velocidade = frequência × distância por braçada).
-> Na cabeça: atenção no controlável e feedback objetivo. Você não acha que melhorou: você vê no número.
-> A piscina não substitui o mar, mas é a melhor base pra ele. Ambiente controlado é onde a gente constrói o que vai usar quando não der pra controlar.
+> Na cabeça: atenção no que dá pra controlar e feedback objetivo. Você não acha que melhorou: você vê no número. É assim que se constrói confiança pro mar.
 > Você conta braçadas no seu treino? 👇
 
 **Pode virar também:** carrossel "Frequência × distância por braçada" · post "Medo de mar: o que dá pra treinar na piscina" · gancho para o capítulo de percurso em etapas e frases de apoio do livro.
@@ -80,7 +103,7 @@ Status: `postado` · `pronto` · `ideia`
 - Craig, A. B. & Pendergast, D. R. (1979). *Relationships of stroke rate, distance per stroke, and velocity in competitive swimming.* Medicine and Science in Sports, 11(3), 278–283. Velocidade de nado como produto de frequência e distância por braçada.
 - Girold, S. et al. (2007). *Effects of dry-land vs. resisted- and assisted-sprint exercises on swimming sprint performances.* Journal of Strength and Conditioning Research, 21(2), 599–605. Treino resistido na água (e assistido) melhorou a velocidade em sprint.
 - Salmoni, A. W., Schmidt, R. A. & Walter, C. B. (1984). *Knowledge of results and motor learning: a review and critical appraisal.* Psychological Bulletin, 95(3), 355–386. Papel do feedback (conhecimento de resultado) no aprendizado motor.
-- **Experiência de treinadora (sem afirmar como ciência):** a sensação de "leveza" ao tirar o paraquedas e o uso da contagem de braçadas como âncora no mar.
+- **Experiência de treinadora (sem afirmar como ciência):** "descansar" a favor da corrente, a sensação de leveza ao tirar o paraquedas e o uso da contagem de braçadas como âncora no mar.
 
 ---
 
