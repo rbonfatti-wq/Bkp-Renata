@@ -35,6 +35,8 @@ Status: `postado` · `pronto` · `ideia`
 | Com paraquedas | 20 | 17 s | ~1,00 m |
 | Sem paraquedas | 13 | 15 s | ~1,54 m |
 
+SWOLF (braçadas + segundos): 29 → 37 → 28.
+
 \* Conta simples: 20 m ÷ braçadas. Na última tomada ele avançou cerca de 15% a mais por braçada, com 1 s a mais no tempo ("praticamente o mesmo tempo").
 
 > ⚠️ **Autorização:** o vídeo mostra o Fábio e cita o Pedro pelo nome. Confirmar com os dois antes de postar (diretrizes: histórias de atletas só com autorização).
@@ -61,6 +63,15 @@ Status: `postado` · `pronto` · `ideia`
 > 💪 No corpo: velocidade na água é frequência de braçada × distância por braçada. Treinar contra a resistência e depois soltar ensina a deslizar mais em cada puxada e gastar menos energia pra mesma distância.
 >
 > 🧠 Na cabeça: contar braçadas leva a atenção pro que depende de você. E o número com o tempo é retorno objetivo: você não acha que melhorou, você vê. É assim que se constrói confiança e segurança pra nadar no mar.
+>
+> 📊 E esses números viram planejamento. A partir deles a gente treina:
+> • Técnica: posição do corpo, pegada e rolamento, pra avançar mais em cada braçada
+> • Força: na água e fora dela, pra puxar mais água com o mesmo gesto
+> • Velocidade e aceleração: saber subir o ritmo quando precisa
+> • Resistência aeróbia (VO2máx): pra manter a braçada eficiente mesmo cansado
+> A meta é ficar mais rápido sem precisar de mais braçadas.
+>
+> Dica: se o seu relógio mostra SWOLF (braçadas + segundos), é esse número que a gente busca baixar.
 >
 > Na piscina, ambiente controlado, a gente constrói técnica, resistência e confiança. No mar, trabalha as especificidades. Dá pra ser leve e forte. 💛
 >
